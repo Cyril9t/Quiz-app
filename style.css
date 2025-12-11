@@ -1,0 +1,448 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    margin: 10px;
+    padding: 10px;
+    /* background: linear-gradient(180deg, rgba(2, 14, 102, 0.841),rgb(210, 186, 9) 100%); */
+    background: linear-gradient(to bottom right, #3c6173, #132228eb, #040f14fc);
+    text-align: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.screen{
+    background-color: azure;
+    height: 100%;
+    border: 2px solid;
+    border-radius: 30px;
+}
+
+.cointainer{
+  padding: 35px;
+  width: 100%;
+  display: block;
+  text-align: center;
+  justify-content: center;
+}
+
+
+.content{
+    text-align: center;
+    justify-content: center;
+}
+
+
+.rotate{
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    width: 24.7%;
+    padding: 1.3px ;
+    border-radius: 10px;
+    background-color: #000000;
+    overflow: hidden;
+    box-shadow: 3px 0 5px 2px  rgba(0, 0, 0, 0.999);
+    z-index: 1;
+}
+
+.rotate::before{
+     content: "";
+     position: absolute;
+     top: 0;
+     bottom: 0;
+     left: -5px;
+     right: -5px;
+     border-radius: 10px;
+     background: linear-gradient(to right, #02ffe1 30%, #000000, #000000, #000000);
+     animation: spin 5s  linear infinite  ;
+     z-index: 0;
+}
+
+.question{
+    justify-content: center;
+    text-align: center;
+    place-content: center;
+    position: relative;
+    z-index: 1;
+    font-weight: 700;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 30px;
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+    height: 6em;
+    width: 19em;
+    border: none;
+    background-color: #415b79;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    /* animation: spin 1s linear infinite; */
+    }
+
+
+/*
+
+ My first idea for the spining boarder on then Questino Board
+
+.question::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 20px;
+    height: 4px;
+    background-color: green;
+    animation: spin 1s linear infinite;
+
+} */
+
+
+
+.grids{
+    justify-content: center;
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(2, 250px);
+    grid-template-rows: repeat(2, 100px);
+}
+
+.answers{
+    /* border-radius: 14px ; */
+    /* border: 2px solid rgba(248, 255, 247, 0.799); */
+    box-shadow: 0 18px 19px 0  rgba(0, 5, 5, 0.952);
+    height: 4em;
+    width: 17em;
+    /* background-color: rgba(12, 2, 86, 0.889); */
+    /* color: white; */
+    background-color: #1029a5ff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 40px;
+    transition: 0.20s;
+}
+
+ .answers:hover{
+    box-shadow: 0 0 20px 10px #56f9ff;
+    border: 1px solid rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+
+.block{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.nextBtn{
+    padding: 10px;
+    border-radius: 9px;
+    border: none;
+    width: 20%;
+    color: rgb(0, 0, 0);
+    background-color: rgba(246, 247, 246, 0.655);
+    margin-top: 13em;
+}
+
+
+.nextBtn:hover{
+    background: rgb(22, 23, 19);
+    box-shadow: 0 0 20px 10px #045a55;
+    border: 1px solid rgb(255, 255, 255);
+    color: white;
+}
+
+
+
+.overLay{
+    position: absolute;
+    backdrop-filter: blur(4px);
+    width: 100%;
+    height: 110%;
+    top: 0;
+    bottom: 0;
+    background-color:#041b29b0;
+    z-index: 2;
+    
+    display: flex;
+    justify-content: center;
+    transition: 1s;
+}
+
+.modal{    
+    position: absolute;
+    width: 40%;
+    height: 43%;
+    top: 10em;
+    bottom: 0;
+    background-color:#000000;
+    border-radius: 15px;
+    box-shadow: 0 0 18px 10px #49488258 ;
+    color: rgb(255, 255, 255);
+    border: 2px solid rgb(117, 103, 103);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: center;
+    text-align: center;
+    z-index: 2;
+}
+
+.writeUP{
+   
+    color: #02ffe1;
+    justify-content: center;
+    text-align: center;
+    
+}
+
+.us{
+    padding: 14px;
+    text-align: justify;
+    color: white;
+    padding-bottom: -17px;
+    
+}
+
+.Start{
+    margin-top: 40px;
+    border: none;
+    padding: 10px;
+    border-radius: 7px;
+    width: 25%;
+}
+
+.leftTiming{
+    text-align: right;
+    justify-self: right;
+}
+
+.timeCountDown{
+    height: 1.5em;
+    background-color: rgb(111, 13, 13);
+    text-align: right;
+    justify-self: right;
+    border-radius: 4px;
+    transition: .14s;
+}
+  
+.text{
+    font-weight: 600;
+    font-size: 30px;
+    color: rgb(254, 145, 145);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.timeing{
+    font-size: 26px;
+    color: rgb(29, 255, 70);
+    font-family: fantasy;
+}
+
+.Allresult{
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    justify-content: center;
+    margin-top: 3em;
+    margin-bottom: -9em;
+}
+
+.borderthrough{
+    padding: 5px;
+    margin-bottom: 5px;
+    border: 1px solid rgb(188, 174, 174); 
+    border-radius: 13px;
+    background: linear-gradient(160deg, #0c1e27, #06151a, #153644);
+}
+
+.Corrected{
+    color: rgb(227, 0, 0);
+    font-weight: 600;
+    background: #ceccccdf;
+    border-radius: 5px;
+    padding: 2px;
+}
+
+.good{
+    color: hwb(120 3% 49%);
+    font-weight: bold;
+    background: #ceccccdf;
+    border-radius: 5px;
+    padding: 2px;
+    width: 20%;
+}
+
+.eachWrong{
+    color: #000000;
+    border: 2px solid  hwb(161 3% 52%);
+    padding: 2px;
+    background-color: hwb(0 77% 20% / 0.587);
+    margin: 6px;
+    border-radius: 6px;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.green{
+    border: 2px solid hwb(161 3% 52%);
+}
+
+.Choices{
+   border: none;
+   padding: 4px;
+   border-radius: 5px;
+   background-color: rgb(71, 12, 12);
+   margin: 5px;
+   color: rgba(248, 202, 202, 0.951);
+}
+
+.path{
+    color: rgb(241, 6, 6);
+}
+
+.Picks{
+   border: none;
+   padding: 4px;
+   border-radius: 5px;
+   background-color: green;
+   margin: 5px;
+}
+
+.Rightpath{
+    background-color: rgb(3, 54, 3);
+    color: #9aada8;
+    font-weight: bolder;
+}
+
+.Correction{
+    color: white;
+}
+
+.hide{
+    display: none;
+    visibility: hidden;
+    overflow: hidden;
+}
+
+.hiddeen{
+    display: none;
+    visibility: hidden;
+}
+
+
+
+
+/* 
+@keyframes spin {
+    0%{
+        transform: rotate(0deg);
+    }
+
+    100%{
+        transform: rotate(360deg);
+    }
+} */
+
+
+
+ @keyframes spin {
+    0%{ transform: rotate(0deg) ;}
+
+    50%{ transform: rotate(180deg);}
+
+    100%{
+        transform: rotate(360deg) ;
+    }
+    
+ }
+
+@media (max-width: 768px) {
+
+    body{
+        background-color: rgb(122, 141, 210);
+        
+    }
+   
+    .content{
+    
+    justify-content: center;
+    text-align: center;
+    flex-direction: row;
+    width: 100%;
+    
+   }
+
+   .question{
+    display: flex;
+    
+    place-items: center;
+    background-color: rgb(31, 121, 40);
+    color: rgb(255, 255, 255);
+    height: 100%;
+    width:  100%;
+    border-radius: 14px;
+    border: 2px solid rgb(255, 255, 255);
+    
+   }
+
+   .grids{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    
+   }
+
+   .answers{
+    margin: 7px;
+    display: flex;
+    background-color: rgb(48, 33, 146);
+    border: 2px solid;
+    width: 100%;
+    
+   }
+
+   .nextBtn{
+    margin-top: 20px;
+    width: 50%;
+    height: 40px;
+    color: black;
+    font-weight: 800;
+    background-color: rgb(255, 255, 255);
+   }
+
+   .modal{
+    height: 56%;
+    width: 70%;
+   }
+
+   .Start{
+    width: 50%;
+   }
+    
+   .rotate{
+      padding: 2px;
+      height: 20%;
+      width: 100%;
+      margin-top: 15px ;
+      
+   }
+
+   .Allresult{
+    display: grid;
+    grid-template-columns: repeat(2, 60%);
+    margin-bottom: 3em;
+   }
+
+   .good{
+    width: 47%;
+   }
+
+   .borderthrough{
+    margin-bottom: 13px;
+   }
+    
+}

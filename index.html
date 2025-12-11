@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QUIZ APP</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="quiz.css" />
+  </head>
+  <body>
+    
+    <span class="show overLay hiddeen">
+      <div class="modal">
+        
+           <h1 class="writeUP">Welcome</h1>
+             <p class="writeUP us">
+          This quiz app is designed to test your knowledge in a fun, simple, and interactive way. 
+          Once you hit the Start button, the built-in timer begins counting, pushing you to think 
+          fast and stay focused. Each question challenges your speed and accuracy, while keeping 
+          the experience light and enjoyable.
+           Get ready to learn, improve, and see how well you can perform under time pressure.
+        </p>
+        <button class="Start">PLay Now</button>
+      </div>
+    </span>
+    <div class="cointainer">
+      <div class="leftTiming">
+        <div class="timeing"></div>
+
+        <div class="timeCountDown"></div>
+      </div>
+
+      <h1 class="text"></h1>
+      <div class="content">
+        <div class="rotate">
+          <div class="questionBoard">
+            <div class="question"></div>
+          </div>
+        </div>
+
+        <div class="Allresult hide">
+          <div class="result"></div>
+
+          <div class="CorrectResult"></div>
+        </div>
+        <div class="grids answerings">
+          <!-- <button class="answers">A</button>
+        <button class="answers">B</button>
+        <button class="answers">C</button>
+        <button class="answers">D</button> -->
+        </div>
+      </div>
+
+      <section class="block">
+        <button class="nextBtn">Next</button>
+      </section>
+    </div>
+
+    <script src="quiz.js"></script>
+  </body>
+</html>
